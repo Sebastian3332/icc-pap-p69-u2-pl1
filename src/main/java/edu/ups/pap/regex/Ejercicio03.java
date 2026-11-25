@@ -6,8 +6,8 @@ import java.util.regex.Matcher;
 
 /** E03: Correos institucionales. Contrato completo en README.md. */
 public class Ejercicio03 {
+    private static final Pattern FORMATO = Pattern.compile("[A-Za-z0-9");
     public static boolean validar(String texto) {
-        // TODO: implementar exclusivamente este ejercicio.
-        throw new UnsupportedOperationException("E03 pendiente");
+        
     }
 }
