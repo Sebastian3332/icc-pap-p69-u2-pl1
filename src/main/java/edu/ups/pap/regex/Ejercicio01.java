@@ -7,18 +7,12 @@ import java.util.regex.Matcher;
 /** E01: Palabras del catálogo. Contrato completo en README.md. */
 public class Ejercicio01 {
 
-    private final static Pattern REGEX = Pattern.compile("[a-z]{4,12}");
+    private static final Pattern FORMATO = Pattern.compile("[a-z]{4,12}");
 
     public static boolean validar(String texto) {
-        if (texto == null) {
-            return false;
-        }
-        Matcher matcher = REGEX.matcher(texto);
-        if (matcher.matches()) {
-            return true;
-        }
-        return false;
+      return texto != null && FORMATO.matcher(texto).matches();
     }
+    
 }
 
-// return texto != null && REGEX.matcher
+
